@@ -1,0 +1,57 @@
+.app-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.5s ease; /* Smooth transition */
+}
+
+/* Dynamic Themes */
+.default-theme { background-color: #f0f2f5; color: #333; }
+.happy-theme   { background-color: #ffeb3b; color: #000; }
+.calm-theme    { background-color: #81d4fa; color: #01579b; }
+.work-theme    { background-color: #ff7043; color: #fff; }
+.tired-theme   { background-color: #5c6bc0; color: #fff; }
+
+.card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  color: #333;
+}
+
+.mood-display span {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.button-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  background: #b65757;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #5fb953;
+}
+
+.reset-btn {
+  margin-top: 10px;
+  width: 100%;
+  background: #333;
+  color: white;
+}

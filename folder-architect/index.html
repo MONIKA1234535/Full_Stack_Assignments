@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Folder Architect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Folder Architect</h1>
+            <p id="status">Status: Ready</p>
+        </header>
+
+        <div class="explorer-card">
+            <div class="folder-item" data-id="1">
+                <span class="icon">📁</span> <strong>Root_Project</strong>
+                <div class="actions">
+                    <button onclick="handleAction('copy', 'Root_Project')">Copy</button>
+                    <button onclick="handleAction('cut', 'Root_Project')">Cut</button>
+                </div>
+            </div>
+            
+            <div class="folder-content">
+                <div class="folder-item" data-id="2">
+                    <span class="icon">📁</span> src_files
+                    <div class="actions">
+                        <button onclick="handleAction('copy', 'src_files')">Copy</button>
+                    </div>
+                </div>
+                <div class="folder-item" data-id="3">
+                    <span class="icon">📄</span> README.md
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

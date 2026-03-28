@@ -1,0 +1,48 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.app-container {
+    width: 400px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+header h1 { font-size: 1.5rem; margin-bottom: 5px; color: #333; }
+#status { font-size: 0.9rem; color: #666; font-style: italic; }
+
+.explorer-card { border: 1px solid #ddd; border-radius: 8px; padding: 10px; }
+
+.folder-item {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    border-bottom: 1px solid #f9f9f9;
+    transition: background 0.2s;
+}
+
+.folder-item:hover { background-color: #f0f7ff; }
+
+.folder-content { margin-left: 25px; border-left: 1px dashed #ccc; }
+
+.icon { margin-right: 10px; }
+
+.actions { margin-left: auto; }
+
+button {
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    cursor: pointer;
+    border: 1px solid #3498db;
+    background: transparent;
+    color: #3498db;
+    border-radius: 4px;
+}
+
+button:hover { background: #3498db; color: white; }

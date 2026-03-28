@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: #f9f9f9;
+}
+
+/* Base Component Styling */
+.component {
+    border: 2px dashed #999;
+    padding: 10px;
+    margin: 5px;
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Specific Layout Components */
+.navbar {
+    height: 60px;
+    border-color: #ff0000; /* Red for Top Level */
+    display: flex;
+    justify-content: space-between;
+}
+
+.main-layout {
+    display: flex;
+    height: calc(100vh - 80px);
+}
+
+.sidebar {
+    width: 200px;
+    border-color: #007bff; /* Blue for Sidebar */
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.content-area {
+    flex-grow: 1;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    border-color: #28a745; /* Green for Grid */
+}
+
+.video-card {
+    height: 150px;
+    border-style: solid;
+    background: #eee;
+}
